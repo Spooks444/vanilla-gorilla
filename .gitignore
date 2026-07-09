@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# Build outputs
+dist/
+build/
+*.egg-info/
+# Secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+secrets/
+credentials/
+# IDE/editor
+*.swp
+*.swo
+*~
+# Logs
+logs/
+*.log
+npm-debug.log*
+# OS
+Desktop.ini
+$RECYCLE.BIN/
